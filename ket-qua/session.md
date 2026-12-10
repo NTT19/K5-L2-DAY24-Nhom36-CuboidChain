@@ -21,7 +21,7 @@
 ## Nhật ký mốc kiểm tra (`labkit`)
 
 - [x] **T1:** Lưu `local/frames.txt` (30 frame), chạy `scripts/session.py` → `ket-qua/schedule.csv`, ghi `SHA256`.
-- [ ] **T2:** Đủ 5 task CVAT 3D + 5 snapshot gốc `r0_L1.csv` … `r0_L5.csv` *(đã xong `L5` task 37/204 cuboid và `L3` task 25/186 cuboid; chờ `L1`, `L2`, `L4`)*.
+- [ ] **T2:** Đủ 5 task CVAT 3D + 5 snapshot gốc `r0_L1.csv` … `r0_L5.csv` *(đã xong `L5` task 37, `L3` task 25, `L2` `r0_L2.csv`; chờ `L1`, `L4`)*.
 - [ ] **T3:** `python -m labkit --checkpoint round-1` PASS.
 - [ ] **T5:** Sinh `ket-qua/schedule_r2.csv` (`--round 2`), cập nhật `guideline_v1.md` & `checks.py`.
 - [ ] **T7:** Khóa bộ v1 (`r2_L1..L5_K2.csv`), `python -m labkit --checkpoint qc` PASS.
