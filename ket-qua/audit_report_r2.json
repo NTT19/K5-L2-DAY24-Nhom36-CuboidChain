@@ -1,0 +1,76 @@
+{
+  "loi_tac_gia": [
+    {
+      "tac_gia": "DucManh",
+      "ma_loi": "E2",
+      "so_loi": 3
+    },
+    {
+      "tac_gia": "DucManh",
+      "ma_loi": "E3",
+      "so_loi": 1
+    },
+    {
+      "tac_gia": "Hung",
+      "ma_loi": "E2",
+      "so_loi": 3
+    },
+    {
+      "tac_gia": "Hung",
+      "ma_loi": "E3",
+      "so_loi": 1
+    },
+    {
+      "tac_gia": "ManhDo",
+      "ma_loi": "E2",
+      "so_loi": 3
+    },
+    {
+      "tac_gia": "ManhDo",
+      "ma_loi": "E3",
+      "so_loi": 1
+    },
+    {
+      "tac_gia": "Tai",
+      "ma_loi": "E2",
+      "so_loi": 3
+    },
+    {
+      "tac_gia": "Tai",
+      "ma_loi": "E3",
+      "so_loi": 1
+    },
+    {
+      "tac_gia": "Trang",
+      "ma_loi": "E2",
+      "so_loi": 3
+    }
+  ],
+  "loi_con_ton_sau_k1": [
+    {
+      "k1": "DucManh",
+      "ma_loi": "E2",
+      "so_loi": 1
+    },
+    {
+      "k1": "Hung",
+      "ma_loi": "E2",
+      "so_loi": 1
+    },
+    {
+      "k1": "ManhDo",
+      "ma_loi": "E2",
+      "so_loi": 1
+    },
+    {
+      "k1": "Tai",
+      "ma_loi": "E2",
+      "so_loi": 1
+    },
+    {
+      "k1": "Trang",
+      "ma_loi": "E2",
+      "so_loi": 1
+    }
+  ]
+}

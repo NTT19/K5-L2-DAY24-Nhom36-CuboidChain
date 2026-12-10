@@ -1,0 +1,6 @@
+lat,frame,finding_id,trang_thai,class,dist_m,ma_loi,muc,rule_id,bang_chung,nguoi_kiem,nguoi_phan_xu,ghi_chu
+L1,s04f21,FR-01,sach,,,,,[R-N36-05],"Quet toan frame s04f21 (59381 diem LiDAR, 25 cuboid <=50m): khong phat hien vat thieu E5 trong 50m",Tai,Tai,Frame it hop nhat cua L1 (25 cuboid); da doi chieu cum diem LiDAR trong ban kinh 50m
+L2,s03f33,FR-02,sach,,,,,[R-N36-05],"Quet toan frame s03f33 (66303 diem LiDAR, 3 cuboid <=50m): khong phat hien vat thieu E5 trong 50m",Trang,Tai,Frame it hop nhat cua L2 (3 cuboid); da doi chieu cum diem LiDAR trong ban kinh 50m
+L3,s04f17,FR-03,sach,,,,,[R-N36-05],"Quet toan frame s04f17 (60975 diem LiDAR, 21 cuboid <=50m): khong phat hien vat thieu E5 trong 50m",ManhDo,Tai,Frame it hop nhat cua L3 (21 cuboid); da doi chieu cum diem LiDAR trong ban kinh 50m
+L4,s02f30,FR-04,sach,,,,,[R-N36-05],"Quet toan frame s02f30 (68335 diem LiDAR, 19 cuboid <=50m): khong phat hien vat thieu E5 trong 50m",DucManh,Tai,Frame it hop nhat cua L4 (19 cuboid); da doi chieu cum diem LiDAR trong ban kinh 50m
+L5,s04f33,FR-05,sach,,,,,[R-N36-05],"Quet toan frame s04f33 (60667 diem LiDAR, 22 cuboid <=50m): khong phat hien vat thieu E5 trong 50m",Hung,Tai,Frame it hop nhat cua L5 (22 cuboid); da doi chieu cum diem LiDAR trong ban kinh 50m

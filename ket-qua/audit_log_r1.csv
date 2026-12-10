@@ -1,1 +1,239 @@
 round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu
+1,L1,s01f19,p12,Car,Hung,Tai,2,E6,chinh,co,PL,Xoa hop ma chi co 4 diem LiDAR (<5 diem) o 30.8m
+1,L1,s01f19,p15,Car,Hung,Tai,2,E2,chinh,co,T,Ha/nang day hop -1.22m -> -1.79m (lech +0.56m > 0.30m theo R_DAY)
+1,L1,s01f19,p17,Cyclist,Hung,Tai,2,E2,chinh,co,T,Ha/nang day hop -1.38m -> -0.92m (lech -0.47m > 0.30m theo R_DAY)
+1,L1,s01f19,p19,Cyclist,Hung,Tai,2,E2,chinh,co,T,Ha/nang day hop -1.18m -> -1.79m (lech +0.61m > 0.30m theo R_DAY)
+1,L1,s01f19,p24,Cyclist,Hung,Tai,2,E2,chinh,co,T,Ha/nang day hop -1.30m -> -0.84m (lech -0.46m > 0.30m theo R_DAY)
+1,L1,s01f19,p8,Car,Hung,Tai,2,E2,chinh,co,T,Ha/nang day hop -1.14m -> -1.59m (lech +0.45m > 0.30m theo R_DAY)
+1,L1,s03f38,p14,Car,Hung,Tai,2,E2,chinh,co,T,Ha/nang day hop -2.55m -> -2.05m (lech -0.50m > 0.30m theo R_DAY)
+1,L1,s03f38,p17,Cyclist,Hung,Tai,2,E2,chinh,co,T,Ha/nang day hop -1.22m -> -1.72m (lech +0.49m > 0.30m theo R_DAY)
+1,L1,s03f38,p19,Car,Hung,Tai,2,E2,chinh,co,T,Ha/nang day hop -1.59m -> -2.20m (lech +0.61m > 0.30m theo R_DAY)
+1,L1,s03f38,p20,Car,Hung,Tai,2,E3,chinh,co,T,Chinh kich thuoc Car (3.20x1.72x1.56 -> 3.80x1.72x1.56m) ve dai chuan
+1,L1,s03f38,p22,Pedestrian,Hung,Tai,2,E2,chinh,co,T,Ha/nang day hop -1.05m -> -1.48m (lech +0.44m > 0.30m theo R_DAY)
+1,L1,s03f38,p29,Pedestrian,Hung,Tai,2,E3,chinh,co,T,Chinh kich thuoc Pedestrian (1.13x0.76x1.83 -> 0.90x0.76x1.83m) ve dai chuan
+1,L1,s03f52,p12,Car,Hung,Tai,2,E6,chinh,co,PL,"Xoa hop ma co >=80% diem sat mat dat (24 diem, nen -1.79m)"
+1,L1,s03f52,p14,Car,Hung,Tai,2,E2,chinh,co,T,Ha/nang day hop -0.86m -> -1.40m (lech +0.54m > 0.30m theo R_DAY)
+1,L1,s03f52,p17,Cyclist,Hung,Tai,2,E2,chinh,co,T,Ha/nang day hop -0.86m -> -1.49m (lech +0.62m > 0.30m theo R_DAY)
+1,L1,s03f52,p31,Car,Hung,Tai,2,E2,chinh,co,T,Ha/nang day hop -1.27m -> -1.75m (lech +0.48m > 0.30m theo R_DAY)
+1,L1,s03f52,p38,Cyclist,Hung,Tai,2,E2,chinh,co,T,Ha/nang day hop -0.63m -> -1.23m (lech +0.60m > 0.30m theo R_DAY)
+1,L1,s03f52,p40,Car,Hung,Tai,2,E6,chinh,co,PL,Xoa hop ma chi co 3 diem LiDAR (<5 diem) o 46.2m
+1,L1,s03f52,p42,Pedestrian,Hung,Tai,2,E3,chinh,co,T,Chinh kich thuoc Pedestrian (1.47x0.76x1.84 -> 0.90x0.76x1.84m) ve dai chuan
+1,L1,s03f52,p6,Cyclist,Hung,Tai,2,E2,chinh,co,T,Ha/nang day hop -1.01m -> -1.46m (lech +0.45m > 0.30m theo R_DAY)
+1,L1,s04f21,p16,Car,Hung,Tai,2,E2,chinh,co,T,Ha/nang day hop -1.62m -> -0.98m (lech -0.64m > 0.30m theo R_DAY)
+1,L1,s04f21,p18,Car,Hung,Tai,2,E2,chinh,co,T,Ha/nang day hop -1.16m -> -1.81m (lech +0.65m > 0.30m theo R_DAY)
+1,L1,s05f05,p11,Car,Hung,Tai,2,E2,chinh,co,T,Ha/nang day hop -1.85m -> -1.37m (lech -0.48m > 0.30m theo R_DAY)
+1,L1,s05f05,p22,Car,Hung,Tai,2,E6,chinh,co,PL,Xoa hop ma chi co 2 diem LiDAR (<5 diem) o 13.8m
+1,L1,s05f05,p26,Cyclist,Hung,Tai,2,E2,chinh,co,T,Ha/nang day hop -0.28m -> 0.31m (lech -0.59m > 0.30m theo R_DAY)
+1,L1,s05f05,p28,Car,Hung,Tai,2,E2,chinh,co,T,Ha/nang day hop -1.17m -> -1.70m (lech +0.53m > 0.30m theo R_DAY)
+1,L1,s05f05,p9,Car,Hung,Tai,2,E2,chinh,co,T,Ha/nang day hop -1.52m -> -2.02m (lech +0.50m > 0.30m theo R_DAY)
+1,L1,s05f51,p12,Pedestrian,Hung,Tai,2,E6,chinh,co,PL,"Xoa hop ma co >=80% diem sat mat dat (5 diem, nen -0.44m)"
+1,L1,s05f51,p15,Pedestrian,Hung,Tai,2,E3,chinh,co,T,Chinh kich thuoc Pedestrian (1.12x0.78x1.88 -> 0.90x0.78x1.88m) ve dai chuan
+1,L1,s05f51,p17,Pedestrian,Hung,Tai,2,E3,chinh,co,T,Chinh kich thuoc Pedestrian (1.18x0.79x1.85 -> 0.90x0.79x1.85m) ve dai chuan
+1,L1,s05f51,p27,Car,Hung,Tai,2,E2,chinh,co,T,Ha/nang day hop -1.49m -> -1.07m (lech -0.42m > 0.30m theo R_DAY)
+1,L1,s05f51,p33,Pedestrian,Hung,Tai,2,E2,chinh,co,T,Ha/nang day hop -1.64m -> -2.25m (lech +0.60m > 0.30m theo R_DAY)
+1,L1,s05f51,p36,Pedestrian,Hung,Tai,2,E3,chinh,co,T,Chinh kich thuoc Pedestrian (1.20x0.68x1.83 -> 0.90x0.68x1.83m) ve dai chuan
+1,L1,s05f51,p38,Car,Hung,Tai,2,E2,chinh,co,T,Ha/nang day hop -1.05m -> -1.60m (lech +0.55m > 0.30m theo R_DAY)
+1,L1,s05f51,p6,Cyclist,Hung,Tai,2,E2,chinh,co,T,Ha/nang day hop -1.35m -> -1.89m (lech +0.54m > 0.30m theo R_DAY)
+1,L1,s01f19,p18,Cyclist,Hung,Trang,3,E2,chinh,co,T,"K2 bat sot day hop lech -0.38m (-1.30m -> -0.92m, >0.30m) theo R_DAY"
+1,L1,s01f19,p25,Car,Hung,Trang,3,E2,chinh,co,T,"K2 bat sot day hop lech -0.36m (-0.95m -> -0.59m, >0.30m) theo R_DAY"
+1,L1,s01f19,p26,Car,Hung,Trang,3,E2,chinh,co,T,"K2 bat sot day hop lech +0.38m (-0.66m -> -1.04m, >0.30m) theo R_DAY"
+1,L1,s01f19,p4,Car,Hung,Trang,3,E2,chinh,co,T,"K2 bat sot day hop lech +0.32m (-1.92m -> -2.24m, >0.30m) theo R_DAY"
+1,L1,s03f38,p24,Cyclist,Hung,Trang,3,E2,chinh,co,T,"K2 bat sot day hop lech +0.33m (-1.41m -> -1.74m, >0.30m) theo R_DAY"
+1,L1,s03f38,p29,Pedestrian,Hung,Trang,3,E2,chinh,co,T,"K2 bat sot day hop lech -0.92m (-0.32m -> 0.61m, >0.30m) theo R_DAY"
+1,L1,s03f38,p35,Cyclist,Hung,Trang,3,E2,chinh,co,T,"K2 bat sot day hop lech +0.40m (-0.86m -> -1.26m, >0.30m) theo R_DAY"
+1,L1,s03f38,p5,Car,Hung,Trang,3,E2,chinh,co,T,"K2 bat sot day hop lech +0.31m (-1.47m -> -1.78m, >0.30m) theo R_DAY"
+1,L1,s03f38,p8,Car,Hung,Trang,3,E2,chinh,co,T,"K2 bat sot day hop lech +0.41m (-1.37m -> -1.79m, >0.30m) theo R_DAY"
+1,L1,s03f52,p15,Cyclist,Hung,Trang,3,E2,chinh,co,T,"K2 bat sot day hop lech +0.37m (-0.62m -> -0.99m, >0.30m) theo R_DAY"
+1,L1,s03f52,p28,Car,Hung,Trang,3,E2,chinh,co,T,"K2 bat sot day hop lech -0.38m (-2.58m -> -2.19m, >0.30m) theo R_DAY"
+1,L1,s03f52,p34,Car,Hung,Trang,3,E2,chinh,co,T,"K2 bat sot day hop lech -0.36m (-0.11m -> 0.25m, >0.30m) theo R_DAY"
+1,L1,s03f52,p35,Pedestrian,Hung,Trang,3,E2,chinh,co,T,"K2 bat sot day hop lech -0.38m (-2.58m -> -2.21m, >0.30m) theo R_DAY"
+1,L1,s04f21,p23,Car,Hung,Trang,3,E2,chinh,co,T,"K2 bat sot day hop lech +0.33m (-1.59m -> -1.92m, >0.30m) theo R_DAY"
+1,L1,s04f21,p7,Car,Hung,Trang,3,E2,chinh,co,T,"K2 bat sot day hop lech +0.30m (-1.55m -> -1.85m, >0.30m) theo R_DAY"
+1,L1,s05f05,p15,Car,Hung,Trang,3,E2,chinh,co,T,"K2 bat sot day hop lech -0.36m (0.19m -> 0.55m, >0.30m) theo R_DAY"
+1,L1,s05f05,p20,Cyclist,Hung,Trang,3,E2,chinh,co,T,"K2 bat sot day hop lech +0.35m (-1.44m -> -1.79m, >0.30m) theo R_DAY"
+1,L1,s05f05,p25,Car,Hung,Trang,3,E2,chinh,co,T,"K2 bat sot day hop lech +0.38m (-1.38m -> -1.77m, >0.30m) theo R_DAY"
+1,L1,s05f51,p10,Cyclist,Hung,Trang,3,E2,chinh,co,T,"K2 bat sot day hop lech -0.31m (-0.77m -> -0.46m, >0.30m) theo R_DAY"
+1,L1,s05f51,p28,Car,Hung,Trang,3,E2,chinh,co,T,"K2 bat sot day hop lech -0.33m (-1.34m -> -1.01m, >0.30m) theo R_DAY"
+1,L1,s05f51,p32,Pedestrian,Hung,Trang,3,E2,chinh,co,T,"K2 bat sot day hop lech -0.32m (-1.40m -> -1.08m, >0.30m) theo R_DAY"
+1,L1,s05f51,p34,Pedestrian,Hung,Trang,3,E2,chinh,co,T,"K2 bat sot day hop lech +0.37m (-1.37m -> -1.74m, >0.30m) theo R_DAY"
+1,L1,s05f51,p40,Car,Hung,Trang,3,E2,chinh,co,T,"K2 bat sot day hop lech +0.36m (-1.87m -> -2.24m, >0.30m) theo R_DAY"
+1,L1,s05f51,p44,Cyclist,Hung,Trang,3,E2,chinh,co,T,"K2 bat sot day hop lech -0.39m (-2.61m -> -2.23m, >0.30m) theo R_DAY"
+1,L2,s01f26,3190,Cyclist,Tai,Trang,2,E6,chinh,co,PL,"Xoa hop nhieu Cyclist o 17.5m (day -1.64m vs nen -1.29m, 65 diem)"
+1,L2,s01f26,3180,Car,Tai,ManhDo,3,E3,chinh,co,T,Noi rong Car w 1.71->2.01m (+17.7%) va l 4.58->4.83m om du 789 diem LiDAR
+1,L2,s01f26,3181,Car,Tai,ManhDo,3,E3,chinh,co,T,Thu gon chieu dai Car l 4.29->3.87m (-9.9%) va dich tam 0.21m khop cum diem
+1,L2,s01f26,3182,Car,Tai,ManhDo,3,E7,chinh,co,T,"Dich tam Car 0.43m va co l 3.92->3.42m, w 1.69->1.48m sat cum diem"
+1,L2,s01f26,3186,Car,Tai,ManhDo,3,E2,chinh,co,T,"Ha day Car -1.29->-1.49m (nen -1.66m, het co R_DAY) va chinh w/h tang 393->425 diem"
+1,L2,s03f02,3255,Car,Tai,ManhDo,3,E2,chinh,co,T,Ha day Car -1.68->-1.73m sat mat duong -1.77m va om 1931->2160 diem LiDAR
+1,L2,s03f02,3259,Car,Tai,ManhDo,3,E3,chinh,co,T,Tang l 3.69->4.16m (+12.7%) va ha day -1.51->-1.63m (nen -1.68m) om 258 diem
+1,L2,s03f02,3261,Car,Tai,ManhDo,3,E3,chinh,co,T,"Chinh kich thuoc Car tai 33.4m (h 1.38->1.13m, can kiem lai vong 2 vi duoi nguong 1.4m)"
+1,L2,s03f19,3279,Car,Tai,ManhDo,3,E7,chinh,co,T,"Dich tam Car 0.44m, thu gon l 3.94->3.52m va xoay yaw +2.0 deg khop cum 239 diem"
+1,L3,s01f27,5232,Car,Trang,ManhDo,2,E2,chinh,co,T,Ha/nang day hop -2.01m -> -1.38m (lech -0.63m > 0.30m theo R_DAY)
+1,L3,s01f27,5234,Car,Trang,ManhDo,2,E2,chinh,co,T,Ha/nang day hop -1.83m -> -2.36m (lech +0.54m > 0.30m theo R_DAY)
+1,L3,s01f27,5249,Cyclist,Trang,ManhDo,2,E3,chinh,co,T,Chinh kich thuoc Cyclist (1.07x0.70x1.71 -> 1.60x0.70x1.71m) ve dai chuan
+1,L3,s01f58,5258,Cyclist,Trang,ManhDo,2,E2,chinh,co,T,Ha/nang day hop -2.12m -> -1.55m (lech -0.57m > 0.30m theo R_DAY)
+1,L3,s01f58,5260,Pedestrian,Trang,ManhDo,2,E3,chinh,co,T,Chinh kich thuoc Pedestrian (1.25x0.82x1.51 -> 0.90x0.82x1.51m) ve dai chuan
+1,L3,s01f58,5267,Car,Trang,ManhDo,2,E2,chinh,co,T,Ha/nang day hop -1.34m -> -1.77m (lech +0.44m > 0.30m theo R_DAY)
+1,L3,s01f58,5270,Cyclist,Trang,ManhDo,2,E2,chinh,co,T,Ha/nang day hop -0.63m -> -1.24m (lech +0.61m > 0.30m theo R_DAY)
+1,L3,s01f58,5271,Cyclist,Trang,ManhDo,2,E2,chinh,co,T,Ha/nang day hop -0.80m -> -1.27m (lech +0.47m > 0.30m theo R_DAY)
+1,L3,s01f58,5273,Car,Trang,ManhDo,2,E2,chinh,co,T,Ha/nang day hop -0.72m -> -1.16m (lech +0.44m > 0.30m theo R_DAY)
+1,L3,s01f58,5276,Cyclist,Trang,ManhDo,2,E2,chinh,co,T,Ha/nang day hop -1.38m -> -1.88m (lech +0.50m > 0.30m theo R_DAY)
+1,L3,s01f58,5279,Car,Trang,ManhDo,2,E2,chinh,co,T,Ha/nang day hop -1.25m -> -1.83m (lech +0.58m > 0.30m theo R_DAY)
+1,L3,s01f58,5284,Cyclist,Trang,ManhDo,2,E2,chinh,co,T,Ha/nang day hop -0.83m -> -1.27m (lech +0.44m > 0.30m theo R_DAY)
+1,L3,s01f58,5285,Car,Trang,ManhDo,2,E3,chinh,co,T,Chinh kich thuoc Car (2.67x1.51x1.45 -> 3.80x1.70x1.45m) ve dai chuan
+1,L3,s01f58,5287,Car,Trang,ManhDo,2,E6,chinh,co,PL,Xoa hop ma chi co 3 diem LiDAR (<5 diem) o 36.4m
+1,L3,s01f58,5289,Pedestrian,Trang,ManhDo,2,E3,chinh,co,T,Chinh kich thuoc Pedestrian (1.05x0.73x1.87 -> 0.90x0.73x1.87m) ve dai chuan
+1,L3,s02f41,5295,Car,Trang,ManhDo,2,E6,chinh,co,PL,"Xoa hop ma co >=80% diem sat mat dat (34 diem, nen -1.66m)"
+1,L3,s02f41,5296,Car,Trang,ManhDo,2,E3,chinh,co,T,Chinh kich thuoc Car (2.42x1.61x1.53 -> 3.80x1.70x1.53m) ve dai chuan
+1,L3,s02f41,5306,Car,Trang,ManhDo,2,E2,chinh,co,T,Ha/nang day hop -1.02m -> -1.44m (lech +0.42m > 0.30m theo R_DAY)
+1,L3,s02f41,5307,Car,Trang,ManhDo,2,E2,chinh,co,T,Ha/nang day hop -1.39m -> -1.82m (lech +0.43m > 0.30m theo R_DAY)
+1,L3,s02f41,5314,Car,Trang,ManhDo,2,E2,chinh,co,T,Ha/nang day hop -1.12m -> -1.54m (lech +0.42m > 0.30m theo R_DAY)
+1,L3,s02f41,5315,Pedestrian,Trang,ManhDo,2,E2,chinh,co,T,Ha/nang day hop -2.12m -> -1.61m (lech -0.51m > 0.30m theo R_DAY)
+1,L3,s02f41,5320,Cyclist,Trang,ManhDo,2,E2,chinh,co,T,Ha/nang day hop -1.28m -> -1.90m (lech +0.62m > 0.30m theo R_DAY)
+1,L3,s04f17,5339,Car,Trang,ManhDo,2,E6,chinh,co,PL,"Xoa hop ma co >=80% diem sat mat dat (16 diem, nen -0.98m)"
+1,L3,s04f17,5340,Cyclist,Trang,ManhDo,2,E2,chinh,co,T,Ha/nang day hop -0.88m -> -1.37m (lech +0.49m > 0.30m theo R_DAY)
+1,L3,s04f17,5341,Car,Trang,ManhDo,2,E2,chinh,co,T,Ha/nang day hop -1.33m -> -1.79m (lech +0.46m > 0.30m theo R_DAY)
+1,L3,s04f31,5356,Car,Trang,ManhDo,2,E2,chinh,co,T,Ha/nang day hop -1.35m -> -1.80m (lech +0.45m > 0.30m theo R_DAY)
+1,L3,s04f31,5357,Cyclist,Trang,ManhDo,2,E2,chinh,co,T,Ha/nang day hop -1.63m -> -2.11m (lech +0.48m > 0.30m theo R_DAY)
+1,L3,s04f31,5358,Cyclist,Trang,ManhDo,2,E2,chinh,co,T,Ha/nang day hop -1.53m -> -2.17m (lech +0.64m > 0.30m theo R_DAY)
+1,L3,s04f31,5361,Car,Trang,ManhDo,2,E2,chinh,co,T,Ha/nang day hop -2.48m -> -2.05m (lech -0.43m > 0.30m theo R_DAY)
+1,L3,s04f31,5365,Pedestrian,Trang,ManhDo,2,E6,chinh,co,PL,Xoa hop ma chi co 4 diem LiDAR (<5 diem) o 31.3m
+1,L3,s05f47,5371,Car,Trang,ManhDo,2,E2,chinh,co,T,Ha/nang day hop -0.35m -> 0.19m (lech -0.54m > 0.30m theo R_DAY)
+1,L3,s05f47,5373,Car,Trang,ManhDo,2,E6,chinh,co,PL,Xoa hop ma chi co 4 diem LiDAR (<5 diem) o 22.2m
+1,L3,s05f47,5379,Car,Trang,ManhDo,2,E2,chinh,co,T,Ha/nang day hop -1.31m -> -1.73m (lech +0.43m > 0.30m theo R_DAY)
+1,L3,s05f47,5384,Cyclist,Trang,ManhDo,2,E2,chinh,co,T,Ha/nang day hop -1.07m -> -1.72m (lech +0.65m > 0.30m theo R_DAY)
+1,L3,s05f47,5392,Car,Trang,ManhDo,2,E2,chinh,co,T,Ha/nang day hop -1.20m -> -1.78m (lech +0.58m > 0.30m theo R_DAY)
+1,L3,s05f47,5396,Car,Trang,ManhDo,2,E2,chinh,co,T,Ha/nang day hop -1.23m -> -1.66m (lech +0.44m > 0.30m theo R_DAY)
+1,L3,s01f27,5235,Car,Trang,DucManh,3,E2,chinh,co,T,"K2 bat sot day hop lech +0.33m (-2.05m -> -2.38m, >0.30m) theo R_DAY"
+1,L3,s01f27,5243,Car,Trang,DucManh,3,E2,chinh,co,T,"K2 bat sot day hop lech -0.33m (-2.05m -> -1.72m, >0.30m) theo R_DAY"
+1,L3,s01f27,5245,Car,Trang,DucManh,3,E2,chinh,co,T,"K2 bat sot day hop lech -0.41m (-2.18m -> -1.77m, >0.30m) theo R_DAY"
+1,L3,s01f58,5269,Cyclist,Trang,DucManh,3,E2,chinh,co,T,"K2 bat sot day hop lech +0.39m (-1.47m -> -1.86m, >0.30m) theo R_DAY"
+1,L3,s01f58,5280,Cyclist,Trang,DucManh,3,E2,chinh,co,T,"K2 bat sot day hop lech -0.30m (-1.71m -> -1.41m, >0.30m) theo R_DAY"
+1,L3,s02f41,5297,Car,Trang,DucManh,3,E2,chinh,co,T,"K2 bat sot day hop lech +0.36m (-1.53m -> -1.89m, >0.30m) theo R_DAY"
+1,L3,s04f17,5328,Car,Trang,DucManh,3,E2,chinh,co,T,"K2 bat sot day hop lech +0.37m (-1.64m -> -2.01m, >0.30m) theo R_DAY"
+1,L3,s04f31,5350,Car,Trang,DucManh,3,E2,chinh,co,T,"K2 bat sot day hop lech +0.34m (-1.47m -> -1.81m, >0.30m) theo R_DAY"
+1,L3,s04f31,5359,Car,Trang,DucManh,3,E2,chinh,co,T,"K2 bat sot day hop lech -0.38m (-2.38m -> -2.00m, >0.30m) theo R_DAY"
+1,L3,s05f47,5376,Cyclist,Trang,DucManh,3,E2,chinh,co,T,"K2 bat sot day hop lech +0.32m (-1.90m -> -2.23m, >0.30m) theo R_DAY"
+1,L3,s05f47,5401,Car,Trang,DucManh,3,E2,chinh,co,T,"K2 bat sot day hop lech -0.35m (-2.07m -> -1.71m, >0.30m) theo R_DAY"
+1,L4,s01f40,130,Cyclist,ManhDo,DucManh,2,E2,chinh,co,T,Ha/nang day hop -2.43m -> -1.49m (lech -0.93m > 0.30m theo R_DAY)
+1,L4,s01f40,138,Cyclist,ManhDo,DucManh,2,E2,chinh,co,T,Ha/nang day hop -1.09m -> -1.81m (lech +0.72m > 0.30m theo R_DAY)
+1,L4,s01f40,141,Cyclist,ManhDo,DucManh,2,E2,chinh,co,T,Ha/nang day hop -2.30m -> -1.72m (lech -0.58m > 0.30m theo R_DAY)
+1,L4,s01f40,143,Cyclist,ManhDo,DucManh,2,E2,chinh,co,T,Ha/nang day hop -1.04m -> -1.84m (lech +0.80m > 0.30m theo R_DAY)
+1,L4,s01f40,152,Cyclist,ManhDo,DucManh,2,E2,chinh,co,T,Ha/nang day hop -1.86m -> -1.27m (lech -0.58m > 0.30m theo R_DAY)
+1,L4,s01f40,153,Cyclist,ManhDo,DucManh,2,E2,chinh,co,T,Ha/nang day hop -1.19m -> -1.84m (lech +0.65m > 0.30m theo R_DAY)
+1,L4,s01f40,155,Car,ManhDo,DucManh,2,E2,chinh,co,T,Ha/nang day hop -0.36m -> -1.10m (lech +0.75m > 0.30m theo R_DAY)
+1,L4,s01f40,156,Pedestrian,ManhDo,DucManh,2,E2,chinh,co,T,Ha/nang day hop -1.29m -> -1.73m (lech +0.45m > 0.30m theo R_DAY)
+1,L4,s02f10,167,Car,ManhDo,DucManh,2,E2,chinh,co,T,Ha/nang day hop -1.23m -> -1.89m (lech +0.66m > 0.30m theo R_DAY)
+1,L4,s02f10,170,Pedestrian,ManhDo,DucManh,2,E2,chinh,co,T,Ha/nang day hop -2.08m -> -1.46m (lech -0.62m > 0.30m theo R_DAY)
+1,L4,s02f10,178,Car,ManhDo,DucManh,2,E6,chinh,co,PL,"Xoa hop ma co >=80% diem sat mat dat (9 diem, nen -0.81m)"
+1,L4,s02f10,184,Car,ManhDo,DucManh,2,E2,chinh,co,T,Ha/nang day hop -0.11m -> -1.81m (lech +1.70m > 0.30m theo R_DAY)
+1,L4,s02f30,109,Car,ManhDo,DucManh,2,E2,chinh,co,T,Ha/nang day hop -1.24m -> -2.08m (lech +0.84m > 0.30m theo R_DAY)
+1,L4,s02f30,114,Cyclist,ManhDo,DucManh,2,E2,chinh,co,T,Ha/nang day hop -1.05m -> -1.81m (lech +0.76m > 0.30m theo R_DAY)
+1,L4,s02f30,116,Car,ManhDo,DucManh,2,E2,chinh,co,T,Ha/nang day hop -0.87m -> -2.04m (lech +1.17m > 0.30m theo R_DAY)
+1,L4,s02f30,99,Car,ManhDo,DucManh,2,E2,chinh,co,T,Ha/nang day hop -1.62m -> -2.07m (lech +0.45m > 0.30m theo R_DAY)
+1,L4,s02f33,15,Pedestrian,ManhDo,DucManh,2,E2,chinh,co,T,Ha/nang day hop -0.85m -> -1.91m (lech +1.06m > 0.30m theo R_DAY)
+1,L4,s02f33,18,Cyclist,ManhDo,DucManh,2,E2,chinh,co,T,Ha/nang day hop -1.43m -> -2.15m (lech +0.72m > 0.30m theo R_DAY)
+1,L4,s02f33,20,Car,ManhDo,DucManh,2,E6,chinh,co,PL,Xoa hop ma chi co 3 diem LiDAR (<5 diem) o 35.3m
+1,L4,s02f33,21,Cyclist,ManhDo,DucManh,2,E2,chinh,co,T,Ha/nang day hop -3.18m -> -4.26m (lech +1.08m > 0.30m theo R_DAY)
+1,L4,s02f33,22,Car,ManhDo,DucManh,2,E6,chinh,co,PL,Xoa hop ma chi co 0 diem LiDAR (<5 diem) o 27.1m
+1,L4,s02f33,26,Cyclist,ManhDo,DucManh,2,E2,chinh,co,T,Ha/nang day hop -0.45m -> -1.74m (lech +1.29m > 0.30m theo R_DAY)
+1,L4,s02f33,27,Car,ManhDo,DucManh,2,E6,chinh,co,PL,Xoa hop ma chi co 1 diem LiDAR (<5 diem) o 18.0m
+1,L4,s02f33,28,Pedestrian,ManhDo,DucManh,2,E3,chinh,co,T,Chinh kich thuoc Pedestrian (1.43x0.66x1.81 -> 0.90x0.66x1.81m) ve dai chuan
+1,L4,s03f32,64,Cyclist,ManhDo,DucManh,2,E2,chinh,co,T,Ha/nang day hop -0.72m -> -1.39m (lech +0.67m > 0.30m theo R_DAY)
+1,L4,s03f32,68,Car,ManhDo,DucManh,2,E6,chinh,co,PL,Xoa hop ma chi co 1 diem LiDAR (<5 diem) o 22.4m
+1,L4,s03f32,71,Cyclist,ManhDo,DucManh,2,E2,chinh,co,T,Ha/nang day hop -1.21m -> -1.75m (lech +0.55m > 0.30m theo R_DAY)
+1,L4,s03f32,74,Cyclist,ManhDo,DucManh,2,E2,chinh,co,T,Ha/nang day hop -0.94m -> -1.38m (lech +0.44m > 0.30m theo R_DAY)
+1,L4,s03f32,77,Cyclist,ManhDo,DucManh,2,E2,chinh,co,T,Ha/nang day hop -1.76m -> -1.32m (lech -0.44m > 0.30m theo R_DAY)
+1,L4,s03f32,78,Car,ManhDo,DucManh,2,E2,chinh,co,T,Ha/nang day hop -0.86m -> -1.78m (lech +0.92m > 0.30m theo R_DAY)
+1,L4,s03f32,81,Cyclist,ManhDo,DucManh,2,E2,chinh,co,T,Ha/nang day hop -0.80m -> -1.43m (lech +0.63m > 0.30m theo R_DAY)
+1,L4,s03f32,82,Pedestrian,ManhDo,DucManh,2,E2,chinh,co,T,Ha/nang day hop -2.40m -> -1.41m (lech -0.99m > 0.30m theo R_DAY)
+1,L4,s03f32,84,Cyclist,ManhDo,DucManh,2,E2,chinh,co,T,Ha/nang day hop -0.82m -> -1.50m (lech +0.68m > 0.30m theo R_DAY)
+1,L4,s03f32,88,Car,ManhDo,DucManh,2,E2,chinh,co,T,Ha/nang day hop -0.30m -> -1.48m (lech +1.18m > 0.30m theo R_DAY)
+1,L4,s03f32,89,Cyclist,ManhDo,DucManh,2,E2,chinh,co,T,Ha/nang day hop -0.87m -> -1.78m (lech +0.91m > 0.30m theo R_DAY)
+1,L4,s03f32,90,Cyclist,ManhDo,DucManh,2,E2,chinh,co,T,Ha/nang day hop -2.74m -> -1.60m (lech -1.15m > 0.30m theo R_DAY)
+1,L4,s03f32,94,Car,ManhDo,DucManh,2,E6,chinh,co,PL,Xoa hop ma chi co 1 diem LiDAR (<5 diem) o 18.8m
+1,L4,s03f32,98,Cyclist,ManhDo,DucManh,2,E2,chinh,co,T,Ha/nang day hop -0.57m -> -1.58m (lech +1.01m > 0.30m theo R_DAY)
+1,L4,s04f12,39,Car,ManhDo,DucManh,2,E2,chinh,co,T,Ha/nang day hop -1.36m -> -1.85m (lech +0.49m > 0.30m theo R_DAY)
+1,L4,s04f12,46,Car,ManhDo,DucManh,2,E6,chinh,co,PL,"Xoa hop ma co >=80% diem sat mat dat (18 diem, nen -1.85m)"
+1,L4,s04f12,47,Car,ManhDo,DucManh,2,E6,chinh,co,PL,Xoa hop ma chi co 2 diem LiDAR (<5 diem) o 19.2m
+1,L4,s04f12,50,Car,ManhDo,DucManh,2,E6,chinh,co,PL,Xoa hop ma chi co 4 diem LiDAR (<5 diem) o 34.0m
+1,L4,s01f40,148,Car,ManhDo,Hung,3,E2,chinh,co,T,"K2 bat sot day hop lech +0.38m (-1.33m -> -1.71m, >0.30m) theo R_DAY"
+1,L4,s01f40,149,Car,ManhDo,Hung,3,E2,chinh,co,T,"K2 bat sot day hop lech -0.37m (-2.21m -> -1.84m, >0.30m) theo R_DAY"
+1,L4,s01f40,154,Car,ManhDo,Hung,3,E2,chinh,co,T,"K2 bat sot day hop lech -0.41m (-2.16m -> -1.74m, >0.30m) theo R_DAY"
+1,L4,s02f10,159,Car,ManhDo,Hung,3,E2,chinh,co,T,"K2 bat sot day hop lech +0.35m (-1.52m -> -1.87m, >0.30m) theo R_DAY"
+1,L4,s02f10,176,Pedestrian,ManhDo,Hung,3,E2,chinh,co,T,"K2 bat sot day hop lech +0.31m (-1.58m -> -1.88m, >0.30m) theo R_DAY"
+1,L4,s02f10,179,Cyclist,ManhDo,Hung,3,E2,chinh,co,T,"K2 bat sot day hop lech +0.42m (-1.40m -> -1.82m, >0.30m) theo R_DAY"
+1,L4,s02f30,105,Car,ManhDo,Hung,3,E2,chinh,co,T,"K2 bat sot day hop lech +0.32m (-1.79m -> -2.11m, >0.30m) theo R_DAY"
+1,L4,s02f30,110,Car,ManhDo,Hung,3,E2,chinh,co,T,"K2 bat sot day hop lech +0.31m (-1.43m -> -1.74m, >0.30m) theo R_DAY"
+1,L4,s02f30,115,Cyclist,ManhDo,Hung,3,E2,chinh,co,T,"K2 bat sot day hop lech +0.38m (-0.97m -> -1.35m, >0.30m) theo R_DAY"
+1,L4,s02f33,1,Car,ManhDo,Hung,3,E2,chinh,co,T,"K2 bat sot day hop lech +0.39m (-1.64m -> -2.04m, >0.30m) theo R_DAY"
+1,L4,s02f33,17,Car,ManhDo,Hung,3,E2,chinh,co,T,"K2 bat sot day hop lech +0.33m (-1.45m -> -1.77m, >0.30m) theo R_DAY"
+1,L4,s02f33,19,Cyclist,ManhDo,Hung,3,E2,chinh,co,T,"K2 bat sot day hop lech -0.34m (-1.58m -> -1.24m, >0.30m) theo R_DAY"
+1,L4,s02f33,29,Car,ManhDo,Hung,3,E2,chinh,co,T,"K2 bat sot day hop lech -0.40m (-2.17m -> -1.77m, >0.30m) theo R_DAY"
+1,L4,s02f33,3,Car,ManhDo,Hung,3,E2,chinh,co,T,"K2 bat sot day hop lech +0.33m (-1.70m -> -2.03m, >0.30m) theo R_DAY"
+1,L4,s02f33,6,Car,ManhDo,Hung,3,E2,chinh,co,T,"K2 bat sot day hop lech +0.30m (-0.82m -> -1.12m, >0.30m) theo R_DAY"
+1,L4,s03f32,59,Car,ManhDo,Hung,3,E2,chinh,co,T,"K2 bat sot day hop lech -0.38m (-2.13m -> -1.76m, >0.30m) theo R_DAY"
+1,L4,s03f32,66,Car,ManhDo,Hung,3,E2,chinh,co,T,"K2 bat sot day hop lech -0.38m (-2.12m -> -1.74m, >0.30m) theo R_DAY"
+1,L4,s03f32,75,Car,ManhDo,Hung,3,E2,chinh,co,T,"K2 bat sot day hop lech +0.38m (-1.08m -> -1.46m, >0.30m) theo R_DAY"
+1,L4,s03f32,85,Pedestrian,ManhDo,Hung,3,E2,chinh,co,T,"K2 bat sot day hop lech +0.35m (-0.99m -> -1.35m, >0.30m) theo R_DAY"
+1,L4,s03f32,91,Car,ManhDo,Hung,3,E2,chinh,co,T,"K2 bat sot day hop lech +0.34m (-1.49m -> -1.83m, >0.30m) theo R_DAY"
+1,L4,s03f32,96,Car,ManhDo,Hung,3,E2,chinh,co,T,"K2 bat sot day hop lech +0.42m (-1.43m -> -1.85m, >0.30m) theo R_DAY"
+1,L4,s04f12,34,Car,ManhDo,Hung,3,E2,chinh,co,T,"K2 bat sot day hop lech +0.31m (-1.54m -> -1.85m, >0.30m) theo R_DAY"
+1,L4,s04f12,48,Pedestrian,ManhDo,Hung,3,E2,chinh,co,T,"K2 bat sot day hop lech -0.41m (-2.22m -> -1.81m, >0.30m) theo R_DAY"
+1,L4,s04f12,49,Car,ManhDo,Hung,3,E2,chinh,co,T,"K2 bat sot day hop lech +0.34m (-1.50m -> -1.84m, >0.30m) theo R_DAY"
+1,L4,s04f12,51,Car,ManhDo,Hung,3,E2,chinh,co,T,"K2 bat sot day hop lech -0.42m (-2.22m -> -1.80m, >0.30m) theo R_DAY"
+1,L4,s04f12,55,Car,ManhDo,Hung,3,E2,chinh,co,T,"K2 bat sot day hop lech +0.36m (0.10m -> -0.27m, >0.30m) theo R_DAY"
+1,L5,s01f44,3332,Cyclist,DucManh,Hung,2,E2,chinh,co,T,Ha/nang day hop -2.10m -> -1.68m (lech -0.42m > 0.30m theo R_DAY)
+1,L5,s01f44,3338,Car,DucManh,Hung,2,E2,chinh,co,T,Ha/nang day hop -1.30m -> -1.92m (lech +0.62m > 0.30m theo R_DAY)
+1,L5,s01f44,3345,Pedestrian,DucManh,Hung,2,E3,chinh,co,T,Chinh kich thuoc Pedestrian (1.14x0.77x1.67 -> 0.90x0.77x1.67m) ve dai chuan
+1,L5,s01f44,3348,Car,DucManh,Hung,2,E2,chinh,co,T,Ha/nang day hop -1.35m -> -1.81m (lech +0.45m > 0.30m theo R_DAY)
+1,L5,s01f44,3353,Car,DucManh,Hung,2,E2,chinh,co,T,Ha/nang day hop -1.29m -> -1.81m (lech +0.52m > 0.30m theo R_DAY)
+1,L5,s01f44,3357,Car,DucManh,Hung,2,E2,chinh,co,T,Ha/nang day hop -1.35m -> -1.78m (lech +0.43m > 0.30m theo R_DAY)
+1,L5,s01f44,3358,Cyclist,DucManh,Hung,2,E2,chinh,co,T,Ha/nang day hop -0.72m -> -1.26m (lech +0.54m > 0.30m theo R_DAY)
+1,L5,s01f44,3360,Cyclist,DucManh,Hung,2,E2,chinh,co,T,Ha/nang day hop -0.77m -> -1.19m (lech +0.42m > 0.30m theo R_DAY)
+1,L5,s01f44,3361,Cyclist,DucManh,Hung,2,E2,chinh,co,T,Ha/nang day hop -0.66m -> -1.31m (lech +0.65m > 0.30m theo R_DAY)
+1,L5,s02f19,3374,Car,DucManh,Hung,2,E2,chinh,co,T,Ha/nang day hop -1.25m -> -1.76m (lech +0.51m > 0.30m theo R_DAY)
+1,L5,s02f19,3375,Car,DucManh,Hung,2,E6,chinh,co,PL,Xoa hop ma chi co 0 diem LiDAR (<5 diem) o 33.5m
+1,L5,s02f19,3381,Car,DucManh,Hung,2,E2,chinh,co,T,Ha/nang day hop -1.62m -> -2.09m (lech +0.47m > 0.30m theo R_DAY)
+1,L5,s02f19,3389,Car,DucManh,Hung,2,E2,chinh,co,T,Ha/nang day hop -1.76m -> -1.21m (lech -0.54m > 0.30m theo R_DAY)
+1,L5,s02f19,3393,Car,DucManh,Hung,2,E2,chinh,co,T,Ha/nang day hop -1.28m -> -1.82m (lech +0.53m > 0.30m theo R_DAY)
+1,L5,s02f19,3394,Car,DucManh,Hung,2,E3,chinh,co,T,Chinh kich thuoc Car (2.95x1.59x1.43 -> 3.80x1.70x1.43m) ve dai chuan
+1,L5,s04f00,3413,Car,DucManh,Hung,2,E2,chinh,co,T,Ha/nang day hop -1.11m -> -1.54m (lech +0.43m > 0.30m theo R_DAY)
+1,L5,s04f00,3414,Cyclist,DucManh,Hung,2,E2,chinh,co,T,Ha/nang day hop -1.09m -> -1.53m (lech +0.44m > 0.30m theo R_DAY)
+1,L5,s04f33,3429,Car,DucManh,Hung,2,E2,chinh,co,T,Ha/nang day hop -2.41m -> -1.97m (lech -0.44m > 0.30m theo R_DAY)
+1,L5,s04f33,3431,Car,DucManh,Hung,2,E3,chinh,co,T,Chinh kich thuoc Car (2.47x1.59x1.47 -> 3.80x1.70x1.47m) ve dai chuan
+1,L5,s04f33,3437,Car,DucManh,Hung,2,E6,chinh,co,PL,"Xoa hop ma co >=80% diem sat mat dat (13 diem, nen -1.77m)"
+1,L5,s04f33,3438,Cyclist,DucManh,Hung,2,E2,chinh,co,T,Ha/nang day hop -1.79m -> -2.21m (lech +0.42m > 0.30m theo R_DAY)
+1,L5,s04f33,3441,Car,DucManh,Hung,2,E2,chinh,co,T,Ha/nang day hop -1.10m -> -1.54m (lech +0.43m > 0.30m theo R_DAY)
+1,L5,s05f34,3458,Cyclist,DucManh,Hung,2,E2,chinh,co,T,Ha/nang day hop -2.01m -> -2.59m (lech +0.58m > 0.30m theo R_DAY)
+1,L5,s05f34,3469,Cyclist,DucManh,Hung,2,E2,chinh,co,T,Ha/nang day hop -1.17m -> -1.69m (lech +0.52m > 0.30m theo R_DAY)
+1,L5,s05f50,3492,Car,DucManh,Hung,2,E2,chinh,co,T,Ha/nang day hop -1.45m -> -2.07m (lech +0.62m > 0.30m theo R_DAY)
+1,L5,s05f50,3495,Car,DucManh,Hung,2,E6,chinh,co,PL,"Xoa hop ma co >=80% diem sat mat dat (38 diem, nen -1.93m)"
+1,L5,s05f50,3500,Cyclist,DucManh,Hung,2,E2,chinh,co,T,Ha/nang day hop -1.78m -> -2.29m (lech +0.51m > 0.30m theo R_DAY)
+1,L5,s05f50,3507,Cyclist,DucManh,Hung,2,E2,chinh,co,T,Ha/nang day hop -1.25m -> -1.75m (lech +0.50m > 0.30m theo R_DAY)
+1,L5,s05f50,3510,Cyclist,DucManh,Hung,2,E2,chinh,co,T,Ha/nang day hop -1.31m -> -1.84m (lech +0.53m > 0.30m theo R_DAY)
+1,L5,s05f50,3519,Car,DucManh,Hung,2,E2,chinh,co,T,Ha/nang day hop -1.86m -> -2.28m (lech +0.42m > 0.30m theo R_DAY)
+1,L5,s05f50,3523,Car,DucManh,Hung,2,E2,chinh,co,T,Ha/nang day hop -1.11m -> -1.55m (lech +0.44m > 0.30m theo R_DAY)
+1,L5,s05f50,3525,Car,DucManh,Hung,2,E2,chinh,co,T,Ha/nang day hop -1.10m -> -1.60m (lech +0.50m > 0.30m theo R_DAY)
+1,L5,s01f44,3344,Car,DucManh,Tai,3,E2,chinh,co,T,"K2 bat sot day hop lech -0.31m (-2.20m -> -1.88m, >0.30m) theo R_DAY"
+1,L5,s01f44,3347,Cyclist,DucManh,Tai,3,E2,chinh,co,T,"K2 bat sot day hop lech -0.32m (-1.80m -> -1.47m, >0.30m) theo R_DAY"
+1,L5,s02f19,3365,Car,DucManh,Tai,3,E2,chinh,co,T,"K2 bat sot day hop lech +0.36m (-1.65m -> -2.00m, >0.30m) theo R_DAY"
+1,L5,s02f19,3373,Cyclist,DucManh,Tai,3,E2,chinh,co,T,"K2 bat sot day hop lech -0.31m (-2.46m -> -2.15m, >0.30m) theo R_DAY"
+1,L5,s04f00,3399,Car,DucManh,Tai,3,E2,chinh,co,T,"K2 bat sot day hop lech +0.37m (-2.05m -> -2.42m, >0.30m) theo R_DAY"
+1,L5,s04f00,3407,Car,DucManh,Tai,3,E2,chinh,co,T,"K2 bat sot day hop lech +0.32m (-1.45m -> -1.77m, >0.30m) theo R_DAY"
+1,L5,s04f00,3408,Car,DucManh,Tai,3,E2,chinh,co,T,"K2 bat sot day hop lech +0.40m (-1.32m -> -1.72m, >0.30m) theo R_DAY"
+1,L5,s04f00,3411,Car,DucManh,Tai,3,E2,chinh,co,T,"K2 bat sot day hop lech +0.39m (-0.45m -> -0.84m, >0.30m) theo R_DAY"
+1,L5,s04f00,3417,Car,DucManh,Tai,3,E2,chinh,co,T,"K2 bat sot day hop lech +0.31m (-1.51m -> -1.82m, >0.30m) theo R_DAY"
+1,L5,s04f33,3432,Car,DucManh,Tai,3,E2,chinh,co,T,"K2 bat sot day hop lech -0.39m (-2.42m -> -2.04m, >0.30m) theo R_DAY"
+1,L5,s05f34,3442,Car,DucManh,Tai,3,E2,chinh,co,T,"K2 bat sot day hop lech +0.34m (-1.91m -> -2.25m, >0.30m) theo R_DAY"
+1,L5,s05f34,3463,Cyclist,DucManh,Tai,3,E2,chinh,co,T,"K2 bat sot day hop lech +0.39m (-0.79m -> -1.18m, >0.30m) theo R_DAY"
+1,L5,s05f34,3464,Car,DucManh,Tai,3,E2,chinh,co,T,"K2 bat sot day hop lech +0.37m (-1.36m -> -1.73m, >0.30m) theo R_DAY"
+1,L5,s05f34,3468,Cyclist,DucManh,Tai,3,E2,chinh,co,T,"K2 bat sot day hop lech +0.35m (-0.85m -> -1.20m, >0.30m) theo R_DAY"
+1,L5,s05f34,3471,Car,DucManh,Tai,3,E2,chinh,co,T,"K2 bat sot day hop lech -0.38m (-1.34m -> -0.96m, >0.30m) theo R_DAY"
+1,L5,s05f34,3472,Car,DucManh,Tai,3,E2,chinh,co,T,"K2 bat sot day hop lech +0.34m (-2.25m -> -2.59m, >0.30m) theo R_DAY"
+1,L5,s05f34,3473,Car,DucManh,Tai,3,E2,chinh,co,T,"K2 bat sot day hop lech +0.37m (-0.83m -> -1.20m, >0.30m) theo R_DAY"
+1,L5,s05f50,3488,Car,DucManh,Tai,3,E2,chinh,co,T,"K2 bat sot day hop lech -0.36m (-1.57m -> -1.21m, >0.30m) theo R_DAY"
+1,L5,s05f50,3505,Pedestrian,DucManh,Tai,3,E2,chinh,co,T,"K2 bat sot day hop lech +0.34m (-1.86m -> -2.21m, >0.30m) theo R_DAY"
+1,L5,s05f50,3515,Car,DucManh,Tai,3,E2,chinh,co,T,"K2 bat sot day hop lech +0.35m (-1.87m -> -2.21m, >0.30m) theo R_DAY"
+1,L5,s05f50,3518,Cyclist,DucManh,Tai,3,E2,chinh,co,T,"K2 bat sot day hop lech -0.33m (-2.53m -> -2.20m, >0.30m) theo R_DAY"
+1,L5,s05f50,3520,Car,DucManh,Tai,3,E2,chinh,co,T,"K2 bat sot day hop lech -0.35m (-2.70m -> -2.36m, >0.30m) theo R_DAY"
+1,L5,s05f50,3521,Pedestrian,DucManh,Tai,3,E2,chinh,co,T,"K2 bat sot day hop lech +0.37m (-1.23m -> -1.60m, >0.30m) theo R_DAY"

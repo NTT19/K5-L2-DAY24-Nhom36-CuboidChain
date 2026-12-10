@@ -1,4 +1,11 @@
-"""Flag cuboids for review using a local VF point cloud and a snapshot CSV."""
+"""Flag cuboids for review using a local VF point cloud and a snapshot CSV.
+
+Updated for Round 2 (Guideline v1) per approved CRs in ket-qua/cr_form.csv:
+- DX-01: Tighten R_DAY bottom-to-ground threshold from 0.30 m to 0.20 m.
+- DX-02: Upgrade R_CENTER_OFFSET to local-frame bounding-box midpoint with >0.55 m threshold
+         to reduce single-sided LiDAR surface bias false positives.
+- DX-03: Tighten R_SIZE tolerance to +-10% within 30 m (keep +-15% for 30-50 m).
+"""
 
 import argparse
 import csv
@@ -25,11 +32,16 @@ class Context:
         self.points = points
         self.boxes = boxes
 
-    def footprint(self, box):
-        dx = self.points[:, 0] - box["x"]
-        dy = self.points[:, 1] - box["y"]
+    def local_uv(self, box, points=None):
+        pts = self.points if points is None else points
+        dx = pts[:, 0] - box["x"]
+        dy = pts[:, 1] - box["y"]
         c, s = math.cos(box["yaw"]), math.sin(box["yaw"])
-        return abs(c * dx + s * dy), abs(-s * dx + c * dy)
+        return c * dx + s * dy, -s * dx + c * dy
+
+    def footprint(self, box):
+        u, v = self.local_uv(box)
+        return abs(u), abs(v)
 
     def points_in_box(self, box):
         u, v = self.footprint(box)
@@ -48,8 +60,10 @@ class Context:
             return None
         return ground
 
-    def size_range(self, cls):
-        return tuple((low * 0.85, high * 1.15) for low, high in SIZES[cls])
+    def size_range(self, cls, dist=50.0):
+        # DX-03: +-10% within 30 m, +-15% in 30-50 m
+        tol = 0.10 if dist <= 30.0 else 0.15
+        return tuple((low * (1.0 - tol), high * (1.0 + tol)) for low, high in SIZES[cls])
 
     def neighbors(self, box, radius):
         return [other for other in self.boxes if other["id"] != box["id"]
@@ -57,13 +71,15 @@ class Context:
 
 
 def rule_day(box, ctx):
+    # DX-01: tightened from 0.30 m to 0.20 m
     ground = ctx.ground_z(box)
     bottom = box["z"] - box["h"] / 2
-    return ["E2"] if ground is not None and abs(bottom - ground) > 0.3 else []
+    return ["E2"] if ground is not None and abs(bottom - ground) > 0.20 else []
 
 
 def rule_size(box, ctx):
-    bounds = ctx.size_range(box["cls"])
+    dist = math.hypot(box["x"], box["y"])
+    bounds = ctx.size_range(box["cls"], dist=dist)
     return ["E3"] if any(not low <= box[axis] <= high
                           for axis, (low, high) in zip(("l", "w", "h"), bounds)) else []
 
@@ -97,12 +113,19 @@ def rule_ground_ghost(box, ctx):
 
 
 def rule_center_offset(box, ctx):
+    # DX-02: use local-frame bounding-box midpoint (p5..p95) to reduce 1-sided LiDAR surface bias
     points = ctx.points_in_box(box)
     if box["occluded"] or len(points) < 15:
         return []
-    center = np.median(points[:, :2], axis=0)
-    offset = math.hypot(center[0] - box["x"], center[1] - box["y"])
-    return ["E7"] if offset > 0.35 else []
+    u, v = ctx.local_uv(box, points)
+    u_lo, u_hi = float(np.percentile(u, 5)), float(np.percentile(u, 95))
+    v_lo, v_hi = float(np.percentile(v, 5)), float(np.percentile(v, 95))
+    # Only flag when cluster spans enough of the object along both axes (not a single thin side)
+    if (u_hi - u_lo) < 0.4 * box["l"] or (v_hi - v_lo) < 0.4 * box["w"]:
+        return []
+    mid_u = 0.5 * (u_lo + u_hi)
+    mid_v = 0.5 * (v_lo + v_hi)
+    return ["E7"] if math.hypot(mid_u, mid_v) > 0.55 else []
 
 
 def rule_yaw_pca(box, ctx):
