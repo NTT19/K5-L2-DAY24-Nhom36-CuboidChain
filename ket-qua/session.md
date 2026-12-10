@@ -28,3 +28,11 @@
 - [x] **T6:** Hoàn thiện 15 snapshot Vòng 2 có cổng QC `checks.py` v1, `ket-qua/audit_log_r2.csv` (19 dòng, 100% `co_bi_script_co=co`), `ket-qua/member_report_v1.md` (TB đạt mục tiêu 95,1%), và `ket-qua/script_report.md`.
 - [x] **T7:** Khóa bộ v1 (`r2_L1..L5_K2.csv`, 813 cuboid ≤ 50 m), hoàn thiện `ket-qua/qc5.csv` (60 cuboid), `ket-qua/qc5-frames.csv` (5 frame), `ket-qua/decision.md` (`Release`); `python -m labkit --checkpoint qc` PASS.
 - [x] **T8–T9:** Lập `ket-qua/gold_report.md` (đủ chi phí pre-label & bài học số liệu; bảng số Gold ẩn chờ Coach công bố) và `ket-qua/present.pdf` (5 slide không ảnh camera/CVAT/BEV); `python -m labkit --checkpoint submit` PASS.
+
+## Ghi chú hỗ trợ sự cố kỹ thuật & xác minh bàn giao (`L1` / Script Lead)
+
+- **Sự cố:** Máy tính của thành viên `Hung` (Phạm Hữu Hưng · `2A202603087` · phụ trách `L1` & Script Lead) gặp sự cố kỹ thuật không thể tự thao tác và push Git kịp tiến độ.
+- **Xử lý:** Thành viên `Tai` (Nguyễn Thành Tài · `2A202603038`) đã hỗ trợ hoàn thiện, chạy kiểm định độc lập lại toàn bộ đầu ra phần việc của `Hung` trên bộ dữ liệu `Data-VF` và dùng tài khoản Git của `Tai` để xác nhận/push giúp lên nhánh `main`:
+  - Xác minh đủ 7 snapshot `L1` (`r0_L1.csv`, `r1_L1_T/K1/K2.csv`, `r2_L1_T/K1/K2.csv`; `scripts/prelabel.py cost` khớp `kept=95, edited=104, deleted=8, added=0`, tiết kiệm **72,7%**).
+  - Chạy lại `scripts/script_eval.py` trên `ket-qua/checks.py` (7 luật) cho Vòng 2 → khớp 100% `ket-qua/script_eval_r2.json` (`Recall = 1.0`, `Hits = 19/19`, `Flags = 425`).
+  - Xác minh `ket-qua/script_report.md` đủ tử số/mẫu số, ví dụ cờ đúng/nhầm và `python -m labkit --checkpoint submit` PASS (giữ nguyên bộ snapshot v1 đã khóa SHA256 `9fa78198102b4532c936271b0f4487cb12900553ce4e48a91bba646ed4b0444b`).
