@@ -14,14 +14,14 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | L1 | `Hung` | `Tai` | `Trang` | `Trang` | `Tai` | `<task_id>` | `s01f19 s04f21 s03f52 s03f38 s05f05 s05f51` |
 | L2 | `Tai` | `Trang` | `ManhDo` | `ManhDo` | `Trang` | `<task_id>` | `s01f26 s02f50 s03f33 s03f19 s03f02 s05f59` |
-| L3 | `Trang` | `ManhDo` | `DucManh` | `DucManh` | `ManhDo` | `<task_id>` | `s04f31 s01f27 s01f58 s02f41 s04f17 s05f47` |
+| L3 | `Trang` | `ManhDo` | `DucManh` | `DucManh` | `ManhDo` | `25` | `s04f31 s01f27 s01f58 s02f41 s04f17 s05f47` |
 | L4 | `ManhDo` | `DucManh` | `Hung` | `Hung` | `DucManh` | `<task_id>` | `s02f33 s04f12 s03f32 s02f30 s01f40 s02f10` |
 | L5 | `DucManh` | `Hung` | `Tai` | `Tai` | `Hung` | `37` | `s02f19 s05f50 s01f44 s04f00 s04f33 s05f34` |
 
 ## Nhật ký mốc kiểm tra (`labkit`)
 
 - [x] **T1:** Lưu `local/frames.txt` (30 frame), chạy `scripts/session.py` → `ket-qua/schedule.csv`, ghi `SHA256`.
-- [ ] **T2:** Đủ 5 task CVAT 3D + 5 snapshot gốc `r0_L1.csv` … `r0_L5.csv` *(đã xong `L5`: task 37, 204 cuboid, `r0_L5.csv`; chờ `L1–L4` từ 4 bạn)*.
+- [ ] **T2:** Đủ 5 task CVAT 3D + 5 snapshot gốc `r0_L1.csv` … `r0_L5.csv` *(đã xong `L5` task 37/204 cuboid và `L3` task 25/186 cuboid; chờ `L1`, `L2`, `L4`)*.
 - [ ] **T3:** `python -m labkit --checkpoint round-1` PASS.
 - [ ] **T5:** Sinh `ket-qua/schedule_r2.csv` (`--round 2`), cập nhật `guideline_v1.md` & `checks.py`.
 - [ ] **T7:** Khóa bộ v1 (`r2_L1..L5_K2.csv`), `python -m labkit --checkpoint qc` PASS.
