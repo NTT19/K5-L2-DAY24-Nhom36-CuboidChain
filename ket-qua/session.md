@@ -13,7 +13,7 @@
 | Phần việc | Tác giả (`T`) | K1 vòng 1 | K2 vòng 1 | K1 vòng 2 | K2 vòng 2 | CVAT Task ID | 6 frame được giao |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | L1 | `Hung` | `Tai` | `Trang` | `Trang` | `Tai` | `<task_id>` | `s01f19 s04f21 s03f52 s03f38 s05f05 s05f51` |
-| L2 | `Tai` | `Trang` | `ManhDo` | `ManhDo` | `Trang` | `<task_id>` | `s01f26 s02f50 s03f33 s03f19 s03f02 s05f59` |
+| L2 | `Tai` | `Trang` | `ManhDo` | `ManhDo` | `Trang` | `33` | `s01f26 s02f50 s03f33 s03f19 s03f02 s05f59` |
 | L3 | `Trang` | `ManhDo` | `DucManh` | `DucManh` | `ManhDo` | `25` | `s04f31 s01f27 s01f58 s02f41 s04f17 s05f47` |
 | L4 | `ManhDo` | `DucManh` | `Hung` | `Hung` | `DucManh` | `<task_id>` | `s02f33 s04f12 s03f32 s02f30 s01f40 s02f10` |
 | L5 | `DucManh` | `Hung` | `Tai` | `Tai` | `Hung` | `37` | `s02f19 s05f50 s01f44 s04f00 s04f33 s05f34` |
