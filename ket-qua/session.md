@@ -36,3 +36,4 @@
   - Xác minh đủ 7 snapshot `L1` (`r0_L1.csv`, `r1_L1_T/K1/K2.csv`, `r2_L1_T/K1/K2.csv`; `scripts/prelabel.py cost` khớp `kept=95, edited=104, deleted=8, added=0`, tiết kiệm **72,7%**).
   - Chạy lại `scripts/script_eval.py` trên `ket-qua/checks.py` (7 luật) cho Vòng 2 → khớp 100% `ket-qua/script_eval_r2.json` (`Recall = 1.0`, `Hits = 19/19`, `Flags = 425`).
   - Xác minh `ket-qua/script_report.md` đủ tử số/mẫu số, ví dụ cờ đúng/nhầm và `python -m labkit --checkpoint submit` PASS (giữ nguyên bộ snapshot v1 đã khóa SHA256 `9fa78198102b4532c936271b0f4487cb12900553ce4e48a91bba646ed4b0444b`).
+
